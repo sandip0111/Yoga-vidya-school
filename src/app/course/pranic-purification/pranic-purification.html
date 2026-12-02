@@ -36,6 +36,15 @@
   </div>
 </section>
 
+<section class="pranic-hero-image-section">
+  <img
+    loading="lazy"
+    [src]="s3Bucket.pranicTable"
+    class="img-fluid pranic-hero-image"
+    alt="pranicTable"
+  />
+</section>
+
 <div class="cooperate-section py-5 section-fower">
   <div>
     <div class="middle-text">
@@ -52,6 +61,7 @@
           Breath Detox Yoga
           <button class="button badge-btn">FREE</button>
         </h4>
+        <p class="project-color">We recommend starting here</p>
         <p><i>Breath Detox Yoga</i> – 7 Days to Purify Your Energy and Mind</p>
         <p>
           This course is a guidance to purify the five vāyus (vital energy
@@ -110,33 +120,6 @@
         </button>
       </div>
     </div>
-    <div class="row align-items-center mainContent">
-      <div class="col-md-6 contentrishi">
-        <h4 style="color: #f47019">Swara Sadhana</h4>
-        <p><i>Swara Sadhana</i> - Align your energies with your actions</p>
-        <p>
-          This workshop explores the ancient science of pranic body rhythms,
-          offering insight into how breath flow can be harnessed to align your
-          energies with your everyday actions — physical and mental. It provides
-          access to rare and sacred teachings once transmitted through
-          guru-disciple traditions, now available in recorded format. Through
-          this practice, you'll develop awareness of the subtle breath patterns
-          (swara) and learn how they influence your vitality, clarity, and
-          harmony.
-        </p>
-        <button class="button swara-button" (click)="goToLink(routEnum.sa)">
-          View Course
-        </button>
-      </div>
-      <div class="col-md-6">
-        <img
-          loading="lazy"
-          class="img-fluid imgRishi100 long-pic top_position"
-          alt="Swara Sadhana"
-          [src]="s3Bucket.swarSadhanaPreRec1"
-        />
-      </div>
-    </div>
   </div>
 </div>
 
@@ -165,6 +148,9 @@
           <span class="batch-label">Next Batch Starts</span>
           <span class="batch-date">January 7th, 2027</span>
         </div>
+        <p class="batch-invite-note">
+          All Pranarambha students will receive an invitation to join by email
+        </p>
       </div>
 
       <div class="prerequisite-section">
@@ -288,6 +274,41 @@
     </div>
   </div>
 </section>
+
+<div class="cooperate-section py-5">
+  <div>
+    <div class="row align-items-center mainContent">
+      <div class="col-md-6 contentrishi">
+        <h4 style="color: #f47019">
+          Swara Sadhana
+          <button class="button badge-btn optional-badge">Optional</button>
+        </h4>
+        <p><i>Swara Sadhana</i> - Align your energies with your actions</p>
+        <p>
+          This workshop explores the ancient science of pranic body rhythms,
+          offering insight into how breath flow can be harnessed to align your
+          energies with your everyday actions — physical and mental. It provides
+          access to rare and sacred teachings once transmitted through
+          guru-disciple traditions, now available in recorded format. Through
+          this practice, you'll develop awareness of the subtle breath patterns
+          (swara) and learn how they influence your vitality, clarity, and
+          harmony.
+        </p>
+        <button class="button swara-button" (click)="goToLink(routEnum.sa)">
+          View Course
+        </button>
+      </div>
+      <div class="col-md-6">
+        <img
+          loading="lazy"
+          class="img-fluid imgRishi100 long-pic top_position"
+          alt="Swara Sadhana"
+          [src]="s3Bucket.swarSadhanaPreRec1"
+        />
+      </div>
+    </div>
+  </div>
+</div>
 
 <section class="pranic-journey-message-section">
   <div class="container">

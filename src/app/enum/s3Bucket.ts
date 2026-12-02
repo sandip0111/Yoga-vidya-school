@@ -219,6 +219,8 @@ export const s3Bucket = {
   chamundeswari: `${environment.imageUrl}IMG_6047.jpeg`,
   somnathpura: `${environment.imageUrl}IMG_7116.jpeg`,
   karanjilake: `${environment.imageUrl}IMG_7117.jpeg`,
+
+  pranicTable: `${environment.imageUrl}IMG_8289.PNG`,
 } as const;
 export const youtubeLink = {
   trainingImportance:

@@ -181,7 +181,6 @@
   box-sizing: border-box;
 }
 
-
 /* Keep the Pranic Purification image and course details aligned side by side. */
 .pranic-about-section > .mb-3 {
   display: grid;
@@ -224,6 +223,13 @@
 
 .next-batch-section {
   margin: 2rem 0;
+}
+
+.batch-invite-note {
+  margin: 0.75rem 0 0;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: #555;
 }
 
 .next-batch-badge {
@@ -287,13 +293,17 @@
 }
 
 .prerequisite-banner::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   right: 0;
   width: 100px;
   height: 100px;
-  background: radial-gradient(circle, rgba(245, 113, 26, 0.1) 1px, transparent 1px);
+  background: radial-gradient(
+    circle,
+    rgba(245, 113, 26, 0.1) 1px,
+    transparent 1px
+  );
   background-size: 15px 15px;
   opacity: 0.5;
 }
@@ -330,7 +340,8 @@
 }
 
 @keyframes pulse-icon {
-  0%, 100% {
+  0%,
+  100% {
     transform: scale(1);
   }
   50% {
@@ -483,7 +494,9 @@
   box-shadow: 0 8px 25px rgba(245, 113, 26, 0.12);
   border-top: 5px solid #f5711a;
   position: relative;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
   overflow: hidden;
 }
 
@@ -493,13 +506,17 @@
 }
 
 .progression-card::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   right: 0;
   width: 80px;
   height: 80px;
-  background: radial-gradient(circle, rgba(245, 113, 26, 0.08) 1px, transparent 1px);
+  background: radial-gradient(
+    circle,
+    rgba(245, 113, 26, 0.08) 1px,
+    transparent 1px
+  );
   background-size: 15px 15px;
 }
 
@@ -510,7 +527,7 @@
   font-size: 3rem;
   font-weight: 700;
   color: rgba(245, 113, 26, 0.15);
-  font-family: 'Arial', sans-serif;
+  font-family: "Arial", sans-serif;
 }
 
 .progression-card-title {
@@ -591,6 +608,82 @@
     rgba(255, 245, 219, 0.94) 60%,
     rgba(249, 117, 30, 0.21) 110%
   );
+}
+.contentrishi .badge-btn {
+  cursor: context-menu;
+  padding: 1px 20px;
+}
+.contentrishi .badge-btn.optional-badge {
+  font-size: 0.7rem !important;
+  font-style: italic;
+  padding: 0 10px;
+  line-height: 1.5;
+  position: relative;
+  top: -12px;
+}
+.pranic-hero-image-section {
+  padding: 0 0 3rem;
+}
+.pranic-hero-card {
+  display: flex;
+  align-items: stretch;
+  background: #fff;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 12px 36px rgba(244, 112, 25, 0.15);
+}
+.pranic-hero-media {
+  flex: 1 1 55%;
+  min-height: 340px;
+}
+.pranic-hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.pranic-hero-text {
+  flex: 1 1 45%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 2.5rem;
+  border-left: 5px solid #f47019;
+}
+.pranic-hero-eyebrow {
+  color: #f47019;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+.pranic-hero-heading {
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.pranic-hero-sub {
+  margin: 0;
+  color: #555;
+}
+.pranic-hero-text .button {
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 767px) {
+  .pranic-hero-card {
+    flex-direction: column;
+  }
+  .pranic-hero-media {
+    min-height: 240px;
+  }
+  .pranic-hero-text {
+    border-left: none;
+    border-top: 5px solid #f47019;
+    padding: 1.75rem 1.5rem;
+  }
 }
 .swara-button {
   margin-top: 0;
