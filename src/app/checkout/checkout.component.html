@@ -201,9 +201,13 @@
                   <div class="deposit-section mt-4 pt-3">
                     <div class="row align-items-center deposit-heading-row m-0">
                       <div class="col p-0">
-                        <span class="summary-section-heading deposit-title"
-                          >Reserve your room with 30% deposit</span
-                        >
+                        <span class="summary-section-heading deposit-title">
+                          @if(slug === routeEnum.pranayamaCertification || slug === routeEnum['200TTC']) {
+                            Reserve your place<br> Limited spots
+                          } @else {
+                            Reserve your room with 30% deposit
+                          }
+                        </span>
                       </div>
                       <div
                         class="col-auto p-0"
