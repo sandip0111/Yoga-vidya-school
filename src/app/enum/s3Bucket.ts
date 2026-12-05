@@ -57,7 +57,7 @@ export const s3Bucket = {
   onlinettcBanner2: `${environment.imageUrl}20221017125032_IMG_8691.jpeg`,
   onlinettcBanner3: `${environment.imageUrl}image_1683567759075.jpg`,
 
-  onlineCourseHero: `${environment.imageUrl}online_sadhana_banner.JPG`,
+  onlineCourseHero: `${environment.imageUrl}online_sadhana_banner_new.jpg`,
   onlineCourseAbout1:
     `${environment.imageUrl}image_1677479957069.JPG`,
   courseMentro1: '../../assets/20190630153357_IMG_0087.JPG',
