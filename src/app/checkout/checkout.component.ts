@@ -162,10 +162,7 @@ export class CheckoutComponent {
     return allowedSlugs.includes(this.slug as any);
   }
   get depositFeesData(): feeInfoDto[] {
-    if (
-      this.slug === routeEnum.rishikeshRetreat ||
-      this.slug === routeEnum.retreats
-    ) {
+    if (this.slug === routeEnum.retreats) {
       return this.feesData.filter((item) =>
         item.title.toLowerCase().includes('single'),
       );
@@ -666,14 +663,18 @@ export class CheckoutComponent {
         { name: 'Full Payment', value: 1 },
         { name: 'Reserve your room with a 30% deposit', value: 3 },
       ];
-    } else if (
-      pageSlug === routeEnum.retreats ||
-      pageSlug === routeEnum.rishikeshRetreat
-    ) {
+    } else if (pageSlug === routeEnum.retreats) {
       this.roomList = [
         { name: 'Shared room', value: 1 },
         { name: 'Single room', value: 2 },
         { name: 'Reserve your Single room with a 30% deposit', value: 3 },
+      ];
+    } else if (pageSlug === routeEnum.rishikeshRetreat) {
+      this.roomList = [
+        { name: 'Shared room', value: 1 },
+        { name: 'Single room', value: 2 },
+        { name: 'Reserve your Shared room with a 30% deposit', value: 3 },
+        { name: 'Reserve your Single room with a 30% deposit', value: 4 },
       ];
     } else if (
       pageSlug === routeEnum.mysore100 ||
@@ -906,10 +907,15 @@ export class CheckoutComponent {
         isBooking30 = true;
         lookupRoomId = 2;
       }
-    } else if (
-      this.slug === this.routeEnum.retreats ||
-      this.slug === this.routeEnum.rishikeshRetreat
-    ) {
+    } else if (this.slug === this.routeEnum.rishikeshRetreat) {
+      if (+roomId === 3) {
+        isBooking30 = true;
+        lookupRoomId = 1;
+      } else if (+roomId === 4) {
+        isBooking30 = true;
+        lookupRoomId = 2;
+      }
+    } else if (this.slug === this.routeEnum.retreats) {
       if (+roomId === 3 || +roomId === 4) {
         isBooking30 = true;
         lookupRoomId = 2;
