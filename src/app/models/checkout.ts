@@ -69,6 +69,7 @@ export interface TwoHundredTTCSignupModel {
   courseTimeDuration?: string;
   id?: string;
   dueAmount?: number;
+  month?: string;
 }
 export interface PranayamaCertificationSignupModel {
   name: string;

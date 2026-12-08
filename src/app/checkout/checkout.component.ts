@@ -729,6 +729,13 @@ export class CheckoutComponent {
         this.originalDueAmount = res.dueAmount || 0;
         this.amount = res.dueAmount || 0;
         this.currencyOptions = isIndian ? ['USD', 'INR'] : ['USD', 'INR'];
+        if (
+          this.slug === routeEnum['200TTC'] &&
+          res.month &&
+          !this.selectedMonth
+        ) {
+          this.selectedMonth = res.month;
+        }
       });
   }
   getCourseBySlug(slug: string) {
@@ -1573,6 +1580,7 @@ export class CheckoutComponent {
       courseTimeDuration: `${twoHundredTTCModel['200TTCStart']} - ${twoHundredTTCModel['200TTCEnd']} (IST)`,
       id: this.paymentId ?? undefined,
       dueAmount: dueAmount,
+      month: this.selectedMonth || undefined,
     };
     if (isPaypal) {
       this.initializePayPalPaymentFor200TTC(signupData);
