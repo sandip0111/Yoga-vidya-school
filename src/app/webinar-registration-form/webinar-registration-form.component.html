@@ -1,23 +1,37 @@
 <section class="about-section">
-  <div class="row m-0">
-    <div class="col-12 p-0">
-      <div class="slider position-relative">
-        <div class="inner image banner-hero-container">
-          <img
-            [src]="imgSlug"
-            class="img-fluid banner_image"
-            alt="One Week of Free Online Learning - Into the Roots of Yoga"
-          />
-          <div class="banner-scrim-overlay" aria-hidden="true"></div>
-          <div class="banner-content-box">
-            <h1 class="banner-text-overlay">
-              One Week of Free Online Learning - <i>“Into the Roots of Yoga”</i>
-            </h1>
-            <!-- <div class="banner-subtitle-overlay">
-              <i class="fa-regular fa-calendar-check banner-calendar-icon" aria-hidden="true"></i>
-              <span [innerHTML]="bannerSubtitle"></span>
-            </div> -->
-          </div>
+  <div class="slider position-relative">
+    <div class="banner-hero-container">
+      <img
+        [src]="imgSlug"
+        class="banner_image"
+        alt="Free Webinar: Breath of Yogis - Sunday 20th December, 5:30 PM IST"
+      />
+      <div class="banner-scrim-overlay" aria-hidden="true"></div>
+      <div class="banner-content-box">
+        <span class="banner-edition-pill">
+          FREE WEBINAR &bull; 4TH &amp; FINAL EDITION
+        </span>
+        <h1 class="banner-text-overlay">
+          BREATH OF YOGIS
+          <span class="hero-edition-note">(for the last time)</span>
+        </h1>
+        <p class="banner-topic-tagline">The Hidden Science of Prana</p>
+        <div class="banner-subtitle-overlay">
+          <i
+            class="fa-regular fa-calendar-check banner-calendar-icon"
+            aria-hidden="true"
+          ></i>
+          <span>Sunday 20th December &ndash; 5:30 PM IST</span>
+        </div>
+        <div class="banner-cta-wrap">
+          <a
+            href="#register-form"
+            (click)="scrollToRegisterForm($event)"
+            class="btn-hero-enroll"
+          >
+            Enroll for Free
+            <i class="fa-solid fa-arrow-down ms-2" aria-hidden="true"></i>
+          </a>
         </div>
       </div>
     </div>
@@ -25,455 +39,210 @@
 </section>
 
 <section class="webinar-details">
-  <div class="container1 webinar-fancy-wrapper">
-    <!-- 🪷 1. Sacred Hero Intro & Personal Glimpse -->
+  <div class="webinar-fancy-wrapper">
+    <!-- Opening Hook & Vayu vs. Prana Distinction -->
     <div class="fancy-hero-intro">
-      <div class="glimpse-quote-card">
-        <div class="quote-om-watermark">🕉️</div>
-        <p class="glimpse-text">
-          “Many of you have been asking what our Yoga Teacher Training classes
-          actually look like.<br class="d-none d-md-inline" />
-          So, we thought we’d give you a glimpse.”
-          <span class="quote-om-emoji">🕉️</span>
-        </p>
-        <p class="glimpse-concluded-text">
-          <span class="project-color"
-            >The Free Learning Week has now concluded, but you can still
-            experience it!</span
-          >
-          The full recording is available to watch at your convenience.
-        </p>
-      </div>
+      <span class="intro-pill-badge">
+        <span class="badge-icon" aria-hidden="true">&#10024;</span>
+        The Hidden Science of Prana
+      </span>
       <h2 class="webinar-main-title">
-        <span class="title-sparkle">✨</span> Into the Roots of Yoga
-        <span class="title-sparkle">✨</span>
+        You breathe every day. But does every breath become Prana?
       </h2>
-      <div class="watch-recordings-wrapper">
-        <a
-          [href]="youtubeLinkEnum.freeWebinerSept"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn-watch-recordings"
-        >
-          <i class="fa-brands fa-youtube me-2"></i>Watch recordings
-        </a>
-      </div>
-      <!-- Narrative Description -->
-      <div class="webinar-narrative-box">
-        <!-- <h3 class="narrative-heading">
-          Join us for five live sessions exploring different dimensions of
-          traditional Yoga:
-        </h3> -->
-        <p class="narrative-lead">
-          This is your opportunity to experience how we approach Yoga at Yoga
-          Vidya School:
-          <strong
-            >through tradition, practice, knowledge, and direct
-            experience.</strong
-          >
+
+      <div class="glimpse-quote-card">
+        <div class="quote-om-watermark" aria-hidden="true">&#128329;&#65039;</div>
+        <p class="glimpse-text">
+          Most people believe that whenever they inhale and exhale, they are
+          practising Pranayama.
         </p>
-        <p class="narrative-sub">
-          If you are considering a Yoga Teacher Training, or simply feel called
-          to understand Yoga beyond the modern practice of asana, we invite you
-          to join us.
+        <p class="glimpse-question-line">
+          But is that really what the yogic tradition teaches?
         </p>
+        <div class="vayu-prana-callout">
+          The air that enters your nostrils is <strong>Vayu</strong>. But
+          <strong>Prana</strong>, in yogic understanding, is not merely the
+          physical air you breathe.
+        </div>
       </div>
     </div>
-    <!-- <div class="schedule-section-wrap">
-      <div class="sessions-list">
-        <div class="session-card">
-          <div class="session-card-header">
-            <div class="session-day-badge">
-              <span class="day-number">Day 1</span>
-              <span class="day-date"
-                >Monday, September 21 &bull; 5:30 PM IST</span
-              >
-            </div>
-            <span class="session-live-tag">
-              <i class="fa-solid fa-circle-dot me-1"></i> Live Class
-            </span>
-          </div>
-          <div class="session-card-body">
-            <div class="session-main-meta">
-              <div class="session-icon-box">📖</div>
-              <div class="session-headings">
-                <h4 class="session-name">History of Yoga</h4>
-                <div class="session-mentor">
-                  <span class="mentor-badge"
-                    ><i class="fa-solid fa-chalkboard-user me-1"></i>
-                    Prashantji</span
-                  >
-                  <span class="mentor-role">Founder, Yoga Vidya School</span>
-                </div>
-              </div>
-            </div>
-            <div class="session-content">
-              <p>
-                On our first day the founder of our school will lead us from
-                tradition to modern practice. Everyone practices yoga and
-                follows a certain tradition but how many of us actually know
-                where that tradition came from?
-              </p>
-              <div class="inquiry-box">
-                <div class="inquiry-header">
-                  <i class="fa-regular fa-compass me-2"></i>Key questions we
-                  will explore:
-                </div>
-                <ul class="inquiry-list">
-                  <li>
-                    <i class="fa-solid fa-chevron-right me-2 inquiry-bullet"></i
-                    >How did yoga evolve?
-                  </li>
-                  <li>
-                    <i class="fa-solid fa-chevron-right me-2 inquiry-bullet"></i
-                    >Where did the different systems of yoga come from?
-                  </li>
-                  <li>
-                    <i class="fa-solid fa-chevron-right me-2 inquiry-bullet"></i
-                    >And how did the yoga we practice today develop?
-                  </li>
-                </ul>
-              </div>
 
-              <p class="session-conclusion">
-                We will go beyond simply practicing yoga. We will explore the
-                origins, history, and evolution of yoga, and understand how
-                different traditions and practices developed over time.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="session-card">
-          <div class="session-card-header">
-            <div class="session-day-badge">
-              <span class="day-number">Day 2</span>
-              <span class="day-date"
-                >Tuesday, September 22 &bull; 5:30 PM IST</span
-              >
-            </div>
-            <span class="session-live-tag">
-              <i class="fa-solid fa-circle-dot me-1"></i> Live Class
-            </span>
-          </div>
-          <div class="session-card-body">
-            <div class="session-main-meta">
-              <div class="session-icon-box">🧘</div>
-              <div class="session-headings">
-                <h4 class="session-name">Hatha Yoga</h4>
-                <div class="session-mentor">
-                  <span class="mentor-badge"
-                    ><i class="fa-solid fa-chalkboard-user me-1"></i>
-                    Shivamji</span
-                  >
-                  <span class="mentor-role"
-                    >Traditional Hatha Teacher &amp; AYUSH Certified Yoga
-                    Therapist</span
-                  >
-                </div>
-              </div>
-            </div>
-            <div class="session-content">
-              <p>
-                On our second day our traditional hatha teacher will lead a
-                class for us. Shivam has studied and practiced yoga in
-                traditional ashrams in Rishikesh, and he has also trained
-                personally under Prashant Jakhmola Ji.
-              </p>
-
-              <div class="credential-pill-box">
-                <span class="cred-pill"
-                  ><i class="fa-solid fa-award me-1"></i> Ministry of AYUSH
-                  Certified</span
-                >
-                <span class="cred-pill"
-                  ><i class="fa-solid fa-heart-pulse me-1"></i> Certified Yoga
-                  Therapist</span
-                >
-                <span class="cred-pill"
-                  ><i class="fa-solid fa-om me-1"></i> Traditional Rishikesh
-                  Lineage</span
-                >
-              </div>
-
-              <p class="session-conclusion">
-                He is a government-certified Yoga Therapist under the Ministry
-                of AYUSH (Ministry of Ayurveda, Yoga and Naturopathy, Unani,
-                Siddha and Homoeopathy), India. His approach combines
-                traditional yogic knowledge with precise alignment and
-                therapeutic application.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="session-card">
-          <div class="session-card-header">
-            <div class="session-day-badge">
-              <span class="day-number">Day 3</span>
-              <span class="day-date"
-                >Wednesday, September 23 &bull; 5:30 PM IST</span
-              >
-            </div>
-            <span class="session-live-tag">
-              <i class="fa-solid fa-circle-dot me-1"></i> Live Class
-            </span>
-          </div>
-          <div class="session-card-body">
-            <div class="session-main-meta">
-              <div class="session-icon-box">🌬️</div>
-              <div class="session-headings">
-                <h4 class="session-name">Pranayama As It Is</h4>
-                <div class="session-mentor">
-                  <span class="mentor-badge"
-                    ><i class="fa-solid fa-chalkboard-user me-1"></i>
-                    Archanaji</span
-                  >
-                  <span class="mentor-role"
-                    >Yogini from Rishikesh &amp; Prāṇa Master</span
-                  >
-                </div>
-              </div>
-            </div>
-            <div class="session-content">
-              <p>
-                On our third day, our Yogini from Rishikesh will lead a
-                Pranayama class for us.
-              </p>
-              <p>
-                Archana’s wider studies include Nāda Yoga (Sound Healing), Yin
-                Yoga, and Pre-Natal and Post-Natal Yoga. She has also been
-                fortunate to learn from traditional masters including Swami
-                Taponidhi of Bihar School of Yoga and Swami Ji Kapri, who worked
-                closely with Swami Satyananda Saraswati Ji.
-              </p>
-
-              <div class="specialization-box">
-                <span class="spec-label"
-                  ><i class="fa-solid fa-feather me-1"></i> Areas of Devotion
-                  &amp; Study:</span
-                >
-                <div class="spec-tags">
-                  <span class="spec-tag">Prāṇāyāma</span>
-                  <span class="spec-tag">Prāṇa Śakti</span>
-                  <span class="spec-tag">Dhyāna</span>
-                  <span class="spec-tag">Haṭha Yoga</span>
-                  <span class="spec-tag">Mantra</span>
-                  <span class="spec-tag">Kuṇḍalinī</span>
-                  <span class="spec-tag">Nāda Yoga</span>
-                </div>
-              </div>
-
-              <p class="session-conclusion">
-                She is particularly devoted to exploring and sharing traditional
-                approaches to Prāṇāyāma, Prāṇa Śakti, Dhyāna, Haṭha Yoga,
-                Mantra, and Kuṇḍalinī.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="session-card">
-          <div class="session-card-header">
-            <div class="session-day-badge">
-              <span class="day-number">Day 4</span>
-              <span class="day-date"
-                >Thursday, September 24 &bull; 5:30 PM IST</span
-              >
-            </div>
-            <span class="session-live-tag">
-              <i class="fa-solid fa-circle-dot me-1"></i> Live Class
-            </span>
-          </div>
-          <div class="session-card-body">
-            <div class="session-main-meta">
-              <div class="session-icon-box">🕉️</div>
-              <div class="session-headings">
-                <h4 class="session-name">Yogic Living</h4>
-                <div class="session-mentor">
-                  <span class="mentor-badge"
-                    ><i class="fa-solid fa-chalkboard-user me-1"></i>
-                    Prashantji</span
-                  >
-                  <span class="mentor-role">Founder, Yoga Vidya School</span>
-                </div>
-              </div>
-            </div>
-            <div class="session-content">
-              <p>
-                On our fourth day we will have a class to take a deeper look at
-                how Yoga extends beyond the mat and becomes a way of living:
-                <strong
-                  >through awareness, discipline, practice, and understanding.
-                  Led by Prashantji.</strong
-                >
-              </p>
-
-              <div class="pillars-row">
-                <div class="pillar-card">
-                  <div class="pillar-icon"><i class="fa-solid fa-eye"></i></div>
-                  <div class="pillar-text">Awareness</div>
-                </div>
-                <div class="pillar-card">
-                  <div class="pillar-icon">
-                    <i class="fa-solid fa-fire-flame-curved"></i>
-                  </div>
-                  <div class="pillar-text">Discipline</div>
-                </div>
-                <div class="pillar-card">
-                  <div class="pillar-icon">
-                    <i class="fa-solid fa-hands-praying"></i>
-                  </div>
-                  <div class="pillar-text">Practice (Sādhana)</div>
-                </div>
-                <div class="pillar-card">
-                  <div class="pillar-icon">
-                    <i class="fa-solid fa-lightbulb"></i>
-                  </div>
-                  <div class="pillar-text">Understanding</div>
-                </div>
-              </div>
-
-              <p class="session-conclusion">
-                Learn how ancient yogic wisdom transforms personal life,
-                relationships, and everyday consciousness into sustained peace
-                and higher alignment.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="session-card finale-card">
-          <div class="session-card-header">
-            <div class="session-day-badge finale-badge">
-              <span class="day-number">Day 5</span>
-              <span class="day-date"
-                >Saturday, September 25 &bull; 5:30 PM IST</span
-              >
-            </div>
-            <span class="session-live-tag tag-special">
-              <i class="fa-solid fa-star me-1"></i> Grand Finale
-            </span>
-          </div>
-          <div class="session-card-body">
-            <div class="session-main-meta">
-              <div class="session-icon-box finale-icon-box">❓</div>
-              <div class="session-headings">
-                <h4 class="session-name">Questions &amp; Answers</h4>
-                <div class="session-mentor">
-                  <span class="mentor-badge finale-mentor"
-                    ><i class="fa-solid fa-users me-1"></i> All Teachers
-                    Present</span
-                  >
-                  <span class="mentor-role"
-                    >Interactive Live Panel &amp; Open Q&amp;A Session</span
-                  >
-                </div>
-              </div>
-            </div>
-            <div class="session-content">
-              <p>
-                To end this fabulous week of learning we will have all teachers
-                answering your questions.
-              </p>
-
-              <div class="qa-highlight-callout">
-                <div class="qa-icon"><i class="fa-solid fa-comments"></i></div>
-                <div class="qa-callout-text">
-                  <strong>Have questions on your mind?</strong> You will receive
-                  a form to drop your questions in advance to make sure everyone
-                  has the chance to ask.
-                </div>
-              </div>
-
-              <p class="session-conclusion">
-                Whether you have questions about personal practice, yogic
-                philosophy, or taking the leap into Yoga Teacher Training, all
-                teachers will be present to guide and support you.
-              </p>
-            </div>
-          </div>
+    <!-- Two-Column Exploration & Inquiry -->
+    <div class="webinar-split-grid">
+      <div class="webinar-visual-col">
+        <div class="webinar-image-frame">
+          <img
+            [src]="s3Bucket.freeWebinnarDetails"
+            alt="Yogic Pranayama practice - Breath of Yogis webinar"
+            class="webinar-detail-image"
+            loading="lazy"
+          />
         </div>
       </div>
-    </div> -->
+
+      <div class="webinar-copy-col">
+        <div class="inquiry-box">
+          <div class="inquiry-header">
+            <i class="fa-regular fa-compass me-2" aria-hidden="true"></i>
+            So what transforms ordinary breathing into the deeper practice of
+            Pranayama?
+          </div>
+          <ul class="inquiry-list">
+            <li>
+              <i
+                class="fa-solid fa-chevron-right me-2 inquiry-bullet"
+                aria-hidden="true"
+              ></i>
+              Is there a process?
+            </li>
+            <li>
+              <i
+                class="fa-solid fa-chevron-right me-2 inquiry-bullet"
+                aria-hidden="true"
+              ></i>
+              Is there preparation?
+            </li>
+            <li>
+              <i
+                class="fa-solid fa-chevron-right me-2 inquiry-bullet"
+                aria-hidden="true"
+              ></i>
+              Is there a certain level of awareness, discipline and mastery
+              required?
+            </li>
+          </ul>
+        </div>
+
+        <div class="webinar-narrative-box">
+          <p class="narrative-lead">
+            A yogi does not approach breathing in the same way as an ordinary
+            person. Through systematic practice, purification, regulation and
+            mastery of Prana, breathing becomes a doorway to deeper states of
+            mind and consciousness.
+          </p>
+          <p class="narrative-sub">
+            Ordinary breathing sustains the body. But can a refined
+            relationship with Prana transform the way we experience ourselves
+            and ultimately lead towards liberation?
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Final Edition Callout -->
+    <div class="edition-callout-card">
+      <p class="edition-year-hook">
+        Don&rsquo;t end this year without discovering the hidden science behind
+        every breath.
+      </p>
+      <p class="edition-description">
+        This is what we are going to explore in the
+        <strong>4th and final edition of BREATH OF YOGIS</strong>.
+      </p>
+      <p class="edition-description">
+        Come prepared to question everything you thought you knew about
+        breathing and Pranayama.
+      </p>
+      <p class="edition-closing-tagline">
+        Don&rsquo;t just learn how to breathe. Discover the hidden science of
+        Prana.
+      </p>
+    </div>
   </div>
 </section>
 
-<div class="watch-recordings-wrapper">
-  <a
-    [href]="youtubeLinkEnum.freeWebinerSept"
-    target="_blank"
-    rel="noopener noreferrer"
-    class="btn-watch-recordings"
-  >
-    <i class="fa-brands fa-youtube me-2"></i>Watch recordings
-  </a>
-</div>
-<!-- <div class="registration-container">
-  <div class="card registration-card" id="register-form">
-    <div class="p-4 pb-0">
-      <p class="register-head">One week. Five sessions. Free access.</p>
-      <p class="register-head mb-4">Recordings will also be available.</p>
-      <p class="form-desc text-center">JOIN NOW: We are waiting for you!</p>
-      <form [formGroup]="registrationForm" (ngSubmit)="onSubmit()">
-        <div class="mb-3 text-start">
-          <label for="name" class="form-label">Name</label>
-          <input
-            type="text"
-            id="name"
-            formControlName="name"
-            class="form-control"
-            [ngClass]="{
-              'is-invalid': submitted && registrationForm.get('name')?.invalid,
-            }"
-          />
-          <div
-            *ngIf="submitted && registrationForm.get('name')?.invalid"
-            class="text-danger"
-          >
-            Name is required.
-          </div>
+<!-- Free Enrollment Form -->
+<section class="registration-section" id="register-form">
+  <div class="registration-container">
+    <div class="card registration-card">
+      <div class="registration-card-header">
+        <span class="register-schedule-chip">
+          <i class="fa-regular fa-clock me-1" aria-hidden="true"></i>
+          Sunday 20th December &bull; 5:30 PM IST &bull; Free Live Webinar
+        </span>
+        <h2 class="register-card-title">Enroll for free here</h2>
+        <p class="register-card-subtitle">
+          Reserve your seat for the 4th and final edition of
+          <strong>BREATH OF YOGIS</strong>.
+        </p>
+      </div>
+
+      <div class="registration-card-body">
+        <div
+          *ngIf="registrationSuccess"
+          class="alert-success-box"
+          role="status"
+          aria-live="polite"
+        >
+          <i class="fa-solid fa-circle-check me-2" aria-hidden="true"></i>
+          <span>
+            You are enrolled! Check your inbox for your confirmation email.
+          </span>
         </div>
 
-        <div class="mb-3 text-start">
-          <label for="email" class="form-label">Email</label>
-          <input
-            type="email"
-            id="email"
-            formControlName="email"
-            class="form-control"
-            [ngClass]="{
-              'is-invalid': submitted && registrationForm.get('email')?.invalid,
-            }"
-          />
-          <div
-            *ngIf="submitted && registrationForm.get('email')?.invalid"
-            class="text-danger"
-          >
-            Please enter a valid email.
+        <form [formGroup]="registrationForm" (ngSubmit)="onSubmit()" novalidate>
+          <div class="mb-3 text-start">
+            <label for="name" class="form-label">
+              Name <span class="required-star">*</span>
+            </label>
+            <input
+              type="text"
+              id="name"
+              formControlName="name"
+              autocomplete="name"
+              placeholder="Enter your full name"
+              class="form-control"
+              [ngClass]="{
+                'is-invalid': submitted && registrationForm.get('name')?.invalid,
+              }"
+            />
+            <div
+              *ngIf="submitted && registrationForm.get('name')?.invalid"
+              class="text-danger mt-1"
+            >
+              Name is required.
+            </div>
           </div>
-        </div>
-        <button type="submit" class="btn btn-primary w-100 py-2.5 mb-4">
-          Join Now
-        </button>
-      </form>
-    </div>
-    <div class="p-4 pb-0">
-      <p class="register-head mb-4">
-        Our last webinar was on August 15th. Check the recordings here:
-      </p>
-      <div class="video-container mb-4">
-        <iframe
-          [src]="'https://www.youtube.com/embed/zbljMSaVBog' | safe"
-          title="YouTube video player"
-          frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen>
-        </iframe>
+
+          <div class="mb-4 text-start">
+            <label for="email" class="form-label">
+              Mail <span class="required-star">*</span>
+            </label>
+            <input
+              type="email"
+              id="email"
+              formControlName="email"
+              autocomplete="email"
+              inputmode="email"
+              placeholder="Enter your email address"
+              class="form-control"
+              [ngClass]="{
+                'is-invalid':
+                  submitted && registrationForm.get('email')?.invalid,
+              }"
+            />
+            <div
+              *ngIf="submitted && registrationForm.get('email')?.invalid"
+              class="text-danger mt-1"
+            >
+              Please enter a valid email address.
+            </div>
+          </div>
+
+          <button
+            type="submit"
+            class="btn btn-primary w-100"
+            [disabled]="isSubmitting"
+          >
+            {{ isSubmitting ? "Enrolling..." : "Enroll for Free" }}
+          </button>
+        </form>
+
+        <p class="register-footer-note">
+          <i class="fa-regular fa-envelope me-1" aria-hidden="true"></i>
+          Access details will be sent directly to your email after registration.
+        </p>
       </div>
     </div>
-    <img
-      [src]="s3Bucket.freeWebinerBottom"
-      alt="Breath of Yogis webinar"
-      class="webinar-detail-image"
-      loading="lazy"
-    />
   </div>
-</div> -->
+</section>

@@ -484,6 +484,15 @@ export const routes: Routes = [
       import('./webinar-registration-form/webinar-registration-form.component').then(
         (m) => m.WebinarRegistrationFormComponent,
       ),
+    data: {
+      seo: {
+        title: 'Free Webinar: Breath of Yogis — The Hidden Science of Prana',
+        description:
+          'Join the 4th and final edition of BREATH OF YOGIS on Sunday, 20th December at 5:30 PM IST. Discover the hidden science of Prana and what transforms ordinary breathing into true Pranayama.',
+        keywords:
+          'Breath of Yogis, Free Yoga Webinar, Hidden Science of Prana, Pranayama Webinar, Vayu and Prana, Yoga Vidya School',
+      },
+    },
   },
   { path: 'proceed-payment', component: PaymentProceedComponent },
   {

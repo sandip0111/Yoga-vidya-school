@@ -106,9 +106,9 @@ export const s3Bucket = {
   taniyaVideo: `${environment.imageUrl}Taniya.MP4`,
 
   freeWebinnarHero: `${environment.imageUrl}IMG_7179.JPG`,
-  freeWebinnarDetails: `${environment.imageUrl}DSC07685.JPG`,
+  freeWebinnarDetails: `${environment.imageUrl}DSC09831.JPG`,
   freeWebinnarDetails2: `${environment.imageUrl}DSC07696.JPG`,
-  freeWebinerBottom: `${environment.imageUrl}DSC07708.JPG`,
+  freeWebinerBottom: `${environment.imageUrl}DSC09831.JPG`,
 
   bali100Hero: `${environment.imageUrl}954A0247.JPG`,
   bali100About1: `${environment.imageUrl}954A0280.JPG`,
