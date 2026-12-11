@@ -227,6 +227,14 @@
       <p class="pranic-guided">
         You did not arrive here by chance — you were guided.
       </p>
+      @if (pranicPurificationIFees.length > 0) {
+        <p class="course-price text-center">
+          Price:
+          @for (fee of pranicPurificationIFees; track $index; let last = $last) {
+            <span>{{ fee.amount | currency : fee.currency : "symbol" : "1.0-2" }}</span>@if (!last) { / }
+          }
+        </p>
+      }
     </div>
   </div>
 
@@ -258,6 +266,14 @@
           <li>🎥 Recordings remain available for 21 extra days after the course ends.</li>
           <li>📩 All Pranic Purification I students will receive an invitation to join by email.</li>
         </ul>
+        @if (pranicPurificationIIFees.length > 0) {
+          <p class="course-price progression-card-price">
+            Price:
+            @for (fee of pranicPurificationIIFees; track $index; let last = $last) {
+              <span>{{ fee.amount | currency : fee.currency : "symbol" : "1.0-2" }}</span>@if (!last) { / }
+            }
+          </p>
+        }
         <div class="progression-card-requirement">
           <span class="requirement-icon">✓</span>
           <span class="requirement-text"
@@ -277,6 +293,14 @@
         <ul class="progression-card-details">
           <li>📩 All Pranic Purification II students will receive an invitation to join by email.</li>
         </ul>
+        @if (pranicBodhFees.length > 0) {
+          <p class="course-price progression-card-price">
+            Price:
+            @for (fee of pranicBodhFees; track $index; let last = $last) {
+              <span>{{ fee.amount | currency : fee.currency : "symbol" : "1.0-2" }}</span>@if (!last) { / }
+            }
+          </p>
+        }
         <div class="progression-card-requirement">
           <span class="requirement-icon">✓</span>
           <span class="requirement-text"

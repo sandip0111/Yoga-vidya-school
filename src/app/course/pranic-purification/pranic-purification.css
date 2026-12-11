@@ -731,3 +731,13 @@
   color: #2c3e50;
   margin-bottom: 1rem;
 }
+
+.progression-card-price {
+  margin-top: auto;
+  position: relative;
+  z-index: 1;
+}
+
+.progression-card-price + .progression-card-requirement {
+  margin-top: 0;
+}

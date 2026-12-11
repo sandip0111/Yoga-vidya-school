@@ -7,7 +7,6 @@ import { routeEnum } from '../../enum/routes';
 import { Router } from '@angular/router';
 import { feesDto } from '../rishikesh/pricing/pricing.component';
 
-
 @Component({
   selector: 'app-pranic-purification',
   imports: [BannerComponent, CurrencyPipe],
@@ -18,32 +17,50 @@ export class PranicPurification {
   routEnum = routeEnum;
   s3Bucket = s3Bucket;
   pranaArambhFees: feesDto[] = [];
-  pranicPurificationFees: feesDto[] = [];
+  pranicPurificationIFees: feesDto[] = [];
+  pranicPurificationIIFees: feesDto[] = [];
+  pranicBodhFees: feesDto[] = [];
+
   constructor(
     private webapiService: WebapiService,
     private router: Router
   ) {}
+
   ngOnInit(): void {
     this.getCourseBySlug(routeEnum.pranOnlinePranaArambh);
-    this.getCourseBySlug(routeEnum.pranicPurification);
+    this.getCourseBySlug(routeEnum.pranicPurificationI);
+    this.getCourseBySlug(routeEnum.pranicPurificationII);
+    this.getCourseBySlug(routeEnum.pranayamaCertification);
   }
+
   getCourseBySlug(slug: string) {
     let data = {
       slug: slug,
     };
     this.webapiService.getCourseById(data).subscribe({
       next: (res: any) => {
-        const currentDate = new Date();
-        if (res.data.length > 0) {
-          if(slug == routeEnum.pranOnlinePranaArambh) {
-            this.pranaArambhFees = res.data[0].feeInfo[0].data;
-            console.log(this.pranaArambhFees)
+        if (res.data?.length > 0 && res.data[0].feeInfo?.length > 0) {
+          const fees = res.data[0].feeInfo[0].data;
+          switch (slug) {
+            case routeEnum.pranOnlinePranaArambh:
+              this.pranaArambhFees = fees;
+              break;
+            case routeEnum.pranicPurificationI:
+              this.pranicPurificationIFees = fees;
+              break;
+            case routeEnum.pranicPurificationII:
+              this.pranicPurificationIIFees = fees;
+              break;
+            case routeEnum.pranayamaCertification:
+              this.pranicBodhFees = fees;
+              break;
           }
         }
       },
       error: () => {},
     });
   }
+
   goToLink(pageLink: string) {
     this.router.navigate([pageLink]);
   }
