@@ -20,6 +20,7 @@ export class PranicPurification {
   pranicPurificationIFees: feesDto[] = [];
   pranicPurificationIIFees: feesDto[] = [];
   pranicBodhFees: feesDto[] = [];
+  swaraSadhanaFees: feesDto[] = [];
 
   constructor(
     private webapiService: WebapiService,
@@ -31,6 +32,7 @@ export class PranicPurification {
     this.getCourseBySlug(routeEnum.pranicPurificationI);
     this.getCourseBySlug(routeEnum.pranicPurificationII);
     this.getCourseBySlug(routeEnum.pranayamaCertification);
+    this.getCourseBySlug(routeEnum.sa);
   }
 
   getCourseBySlug(slug: string) {
@@ -53,6 +55,9 @@ export class PranicPurification {
               break;
             case routeEnum.pranayamaCertification:
               this.pranicBodhFees = fees;
+              break;
+            case routeEnum.sa:
+              this.swaraSadhanaFees = fees;
               break;
           }
         }

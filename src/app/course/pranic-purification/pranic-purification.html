@@ -331,6 +331,14 @@
           (swara) and learn how they influence your vitality, clarity, and
           harmony.
         </p>
+        @if (swaraSadhanaFees.length > 0) {
+          <p class="course-price">
+            Price:
+            @for (fee of swaraSadhanaFees; track $index; let last = $last) {
+              <span>{{ fee.amount | currency : fee.currency : "symbol" : "1.0-2" }}</span>@if (!last) { / }
+            }
+          </p>
+        }
         <button class="button swara-button" (click)="goToLink(routEnum.sa)">
           View Course
         </button>
