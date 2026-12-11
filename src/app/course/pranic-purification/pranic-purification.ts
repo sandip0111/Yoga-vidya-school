@@ -1,27 +1,30 @@
 import { Component } from '@angular/core';
+import { CurrencyPipe } from '@angular/common';
 import { s3Bucket } from '../../enum/s3Bucket';
 import { BannerComponent } from '../banner/banner.component';
 import { WebapiService } from '../../webapi.service';
 import { routeEnum } from '../../enum/routes';
 import { Router } from '@angular/router';
+import { feesDto } from '../rishikesh/pricing/pricing.component';
 
 
 @Component({
   selector: 'app-pranic-purification',
-  imports: [BannerComponent],
+  imports: [BannerComponent, CurrencyPipe],
   templateUrl: './pranic-purification.html',
   styleUrl: './pranic-purification.css',
 })
 export class PranicPurification {
   routEnum = routeEnum;
   s3Bucket = s3Bucket;
-  feesData!: { title: any; amount: any; currency: any };
+  pranaArambhFees: feesDto[] = [];
+  pranicPurificationFees: feesDto[] = [];
   constructor(
     private webapiService: WebapiService,
     private router: Router
   ) {}
   ngOnInit(): void {
-    
+    this.getCourseBySlug(routeEnum.pranOnlinePranaArambh);
     this.getCourseBySlug(routeEnum.pranicPurification);
   }
   getCourseBySlug(slug: string) {
@@ -32,11 +35,10 @@ export class PranicPurification {
       next: (res: any) => {
         const currentDate = new Date();
         if (res.data.length > 0) {
-          this.feesData = {
-            title: res.data[0].coursetitle,
-            amount: res.data[0].feeInfo[0]?.amount,
-            currency: res.data[0].feeInfo[0]?.currency,
-          };
+          if(slug == routeEnum.pranOnlinePranaArambh) {
+            this.pranaArambhFees = res.data[0].feeInfo[0].data;
+            console.log(this.pranaArambhFees)
+          }
         }
       },
       error: () => {},

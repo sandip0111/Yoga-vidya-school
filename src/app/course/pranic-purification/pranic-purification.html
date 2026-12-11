@@ -111,6 +111,14 @@
           (swara) and learn how they influence your vitality, clarity, and
           harmony.
         </p>
+        @if (pranaArambhFees.length > 0) {
+          <p class="course-price">
+            Price:
+            @for (fee of pranaArambhFees; track $index; let last = $last) {
+              <span>{{ fee.amount | currency : fee.currency : "symbol" : "1.0-2" }}</span>@if (!last) { / }
+            }
+          </p>
+        }
         <button
           class="button"
           style="margin-top: 0"
@@ -237,7 +245,7 @@
     <h2 class="progression-section-title">Continue Your Journey</h2>
     <div class="progression-cards-wrapper">
       <div class="progression-card">
-        <div class="progression-card-number">02</div>
+        <!-- <div class="progression-card-number">02</div> -->
         <h3 class="progression-card-title">Pranic Purification II</h3>
         <p class="progression-card-description">
           A second 21-day sadhana for those who wish to deepen their practice
@@ -259,7 +267,7 @@
       </div>
 
       <div class="progression-card">
-        <div class="progression-card-number">03</div>
+        <!-- <div class="progression-card-number">03</div> -->
         <h3 class="progression-card-title">Pranic Bodh</h3>
         <p class="progression-card-description">
           Our advanced Pranayama Certification Program (Yoga Alliance), intended

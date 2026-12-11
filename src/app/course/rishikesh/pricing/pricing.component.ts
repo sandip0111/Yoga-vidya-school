@@ -173,7 +173,7 @@ interface pricingDto {
 }
 export interface feesDto {
   amount: number;
-  discount: number;
+  discount?: number;
   currency: string;
   title?: string;
 }
