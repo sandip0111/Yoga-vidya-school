@@ -162,7 +162,6 @@ export class CurriculumComponent implements OnInit {
       this.currData = changes['data'].currentValue?.curr;
       this.title = changes['data'].currentValue?.title;
     }
-    // console.log(this.feesData,'--');
   }
   goToPaymentPage() {
     this.router.navigate([`/checkout/${this.slug}`]);

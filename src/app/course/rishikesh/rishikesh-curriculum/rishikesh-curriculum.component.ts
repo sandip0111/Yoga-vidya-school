@@ -64,7 +64,6 @@ export class RishikeshCurriculumComponent implements OnInit {
       }
     }
 
-    //  console.log(changes['data'].currentValue);
   }
   openCloseTab(index: number) {
     if (this.selectedIndex === index) {

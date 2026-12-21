@@ -105,9 +105,6 @@ export class ScheduleComponent implements OnInit {
     else{
       this.eventList = [];
     }
-
-    //  console.log(this.eventList,'--');
-
   }
 
   ngOnInit() {

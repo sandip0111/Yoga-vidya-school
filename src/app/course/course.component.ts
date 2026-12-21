@@ -151,8 +151,6 @@ export class CourseComponent {
     if (typeof window === 'undefined' || typeof document === 'undefined') {
       return;
     }
-
-    console.log(slug, 'slug--- ');
     this.pixelTracking.trackViewContent(
       'online-yoga-classes',
       'online-yoga-classes'

@@ -111,6 +111,5 @@ export class ExcursionsComponent implements OnInit {
   }
 
   ngOnInit() {
-    // console.log(this.exsData,'-');
   }
 }

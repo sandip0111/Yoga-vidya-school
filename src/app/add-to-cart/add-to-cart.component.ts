@@ -46,7 +46,6 @@ export class AddToCartComponent implements AfterViewInit, OnDestroy {
   }
 
   onOptionChange(selected: string): void {
-    console.log('Selected option:', selected);
     this.selectedCurrency = selected;
     this.cartService.setCurrency(selected);
     this.updateTotalAmount(this.selectedCurrency);

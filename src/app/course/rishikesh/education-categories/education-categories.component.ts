@@ -95,6 +95,5 @@ export class EducationCategoriesComponent implements OnInit {
 
   ngOnChanges(changes: SimpleChanges): void {
     this.fees = changes['data'].currentValue;
-    // console.log(this.ytData,'--');
   }
 }

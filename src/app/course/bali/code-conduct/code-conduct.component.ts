@@ -36,8 +36,6 @@ export class CodeConductComponent implements OnInit {
 
   ngOnChanges(changes: SimpleChanges):void {
     this.cdData = changes['data'].currentValue;
-    // console.log(changes['data'],'--');
-
   }
 
   ngOnInit() {

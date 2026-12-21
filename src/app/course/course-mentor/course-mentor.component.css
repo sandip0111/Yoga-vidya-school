@@ -175,6 +175,17 @@
     font-weight: 500;
     padding-inline: 7rem;
   }
+  ul {
+    font-size: 20px;
+    font-weight: 500;
+    padding-left: calc(7rem + 1.5rem);
+    padding-right: 7rem;
+    list-style-position: outside;
+    margin-bottom: 1rem;
+    li {
+      line-height: 1.6;
+    }
+  }
   .record-data {
     padding-inline: 7rem;
     p {
@@ -189,6 +200,12 @@
       font-size: 20px;
       font-weight: 500;
       padding-inline: 10px;
+    }
+    ul {
+      font-size: 20px;
+      font-weight: 500;
+      padding-left: calc(10px + 1.5rem);
+      padding-right: 10px;
     }
     .record-data {
       padding-inline: 10px;
