@@ -25,12 +25,13 @@
         </div>
         <div class="banner-cta-wrap">
           <a
-            href="#register-form"
-            (click)="scrollToRegisterForm($event)"
+            [href]="recordingUrl"
+            target="_blank"
+            rel="noopener noreferrer"
             class="btn-hero-enroll"
           >
-            Enroll for Free
-            <i class="fa-solid fa-arrow-down ms-2" aria-hidden="true"></i>
+            <i class="fa-brands fa-youtube me-2" aria-hidden="true"></i>
+            Watch the Recordings
           </a>
         </div>
       </div>
@@ -151,8 +152,8 @@
   </div>
 </section>
 
-<!-- Free Enrollment Form -->
-<section class="registration-section" id="register-form">
+<!-- Webinar Recording Link -->
+<section class="registration-section" id="watch-recordings">
   <div class="registration-container">
     <div class="card registration-card">
       <div class="registration-card-header">
@@ -160,88 +161,23 @@
           <i class="fa-regular fa-clock me-1" aria-hidden="true"></i>
           Sunday 20th December &bull; 5:30 PM IST &bull; Free Live Webinar
         </span>
-        <h2 class="register-card-title">Enroll for free here</h2>
+        <h2 class="register-card-title">Watch the Recordings</h2>
         <p class="register-card-subtitle">
-          Reserve your seat for the 4th and final edition of
-          <strong>BREATH OF YOGIS</strong>.
+          Watch the 4th and final edition of
+          <strong>BREATH OF YOGIS</strong> on YouTube.
         </p>
       </div>
 
-      <div class="registration-card-body">
-        <div
-          *ngIf="registrationSuccess"
-          class="alert-success-box"
-          role="status"
-          aria-live="polite"
+      <div class="registration-card-body text-center">
+        <a
+          [href]="recordingUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary w-100 text-decoration-none d-inline-flex align-items-center justify-content-center"
         >
-          <i class="fa-solid fa-circle-check me-2" aria-hidden="true"></i>
-          <span>
-            You are enrolled! Check your inbox for your confirmation email.
-          </span>
-        </div>
-
-        <form [formGroup]="registrationForm" (ngSubmit)="onSubmit()" novalidate>
-          <div class="mb-3 text-start">
-            <label for="name" class="form-label">
-              Name <span class="required-star">*</span>
-            </label>
-            <input
-              type="text"
-              id="name"
-              formControlName="name"
-              autocomplete="name"
-              placeholder="Enter your full name"
-              class="form-control"
-              [ngClass]="{
-                'is-invalid': submitted && registrationForm.get('name')?.invalid,
-              }"
-            />
-            <div
-              *ngIf="submitted && registrationForm.get('name')?.invalid"
-              class="text-danger mt-1"
-            >
-              Name is required.
-            </div>
-          </div>
-
-          <div class="mb-4 text-start">
-            <label for="email" class="form-label">
-              Mail <span class="required-star">*</span>
-            </label>
-            <input
-              type="email"
-              id="email"
-              formControlName="email"
-              autocomplete="email"
-              inputmode="email"
-              placeholder="Enter your email address"
-              class="form-control"
-              [ngClass]="{
-                'is-invalid':
-                  submitted && registrationForm.get('email')?.invalid,
-              }"
-            />
-            <div
-              *ngIf="submitted && registrationForm.get('email')?.invalid"
-              class="text-danger mt-1"
-            >
-              Please enter a valid email address.
-            </div>
-          </div>
-
-          <button
-            type="submit"
-            class="btn btn-primary w-100"
-            [disabled]="isSubmitting"
-          >
-            {{ isSubmitting ? "Enrolling..." : "Enroll for Free" }}
-          </button>
-        </form>
-
-        <p class="register-footer-note">
-          <i class="fa-regular fa-envelope me-1" aria-hidden="true"></i>
-          Access details will be sent directly to your email after registration.
-        </p>
+          <i class="fa-brands fa-youtube me-2" aria-hidden="true"></i>
+          Watch the Recordings
+        </a>
       </div>
     </div>
   </div>
